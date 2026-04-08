@@ -1,0 +1,7 @@
+Test@Email.com
+hello@domain.com
+TEST@email.com
+user123@gmail.com
+Hello@domain.com
+example@yahoo.com
+user123@gmail.com
